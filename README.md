@@ -19,3 +19,4 @@ A web-based application to manage student information, attendance, academic reco
 ## Project Management
 Course: INT416
 Tool: GitHub
+Student Registration Module.
